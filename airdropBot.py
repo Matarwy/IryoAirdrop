@@ -29,6 +29,8 @@ import storage as Storage
 import eosAddress as EOSchecker
 from fetcher import TelegramGroupChecker
 
+import utils.transport
+import utils.session
 BOT_TOKEN = "XXX:XXXXX"
 #BOT_TOKEN = "XXX:XXXX"
 SALT = "verySaltyXXXX"
